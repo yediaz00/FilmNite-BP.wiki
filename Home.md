@@ -116,6 +116,12 @@ Sketch
 Wireframe
 ---------
 
+Propuesta arquitectura base
+---------------------------
+
+![](https://github.com/yediaz00/trabalho/assets/159930844/920ed67c-24be-4a23-b517-9e5831a4296b)
+
+
 Datos de contacto
 =================
 
